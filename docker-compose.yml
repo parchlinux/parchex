@@ -4,5 +4,5 @@ services:
     container_name: parchex-bot
     restart: unless-stopped
     volumes:
-      - .:/usr/src/app
+      - .:/app
     network_mode: host
