@@ -32,6 +32,6 @@
     "@types/node": "^22.14.0",
     "@types/nodemon": "^1.19.6",
     "@types/winston": "^2.4.4",
-    "nodemon": "^3.1.9"
+    "nodemon": "^3.1.14"
   }
 }
